@@ -1,0 +1,3 @@
+int x;
+y = 10;  // ERROR: y no declarada
+print(x);

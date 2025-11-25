@@ -1,0 +1,7 @@
+bool flag1;
+bool flag2;
+bool result;
+flag1 = true;
+flag2 = false;
+result = flag1 && flag2;
+print(result);

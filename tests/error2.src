@@ -1,0 +1,4 @@
+int number;
+bool flag;
+number = true;  // ERROR: int = bool
+flag = 42;      // ERROR: bool = int

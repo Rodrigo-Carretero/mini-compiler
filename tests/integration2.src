@@ -1,0 +1,18 @@
+int global;
+global = 100;
+
+{
+    int local;
+    local = 50;
+    global = global + local;
+    print(global);
+}
+
+{
+    int local;
+    local = 25;
+    global = global - local;
+    print(global);
+}
+
+print(global);
